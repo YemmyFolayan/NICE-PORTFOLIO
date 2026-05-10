@@ -1,5 +1,5 @@
 /* =========================================================
-   Michael Folayan — Portfolio interactions
+   Michael Folayan | Portfolio interactions
    ========================================================= */
 
 (function () {

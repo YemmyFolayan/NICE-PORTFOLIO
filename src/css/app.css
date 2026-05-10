@@ -118,6 +118,12 @@ header { padding-top: 9rem !important; }
   header { padding-top: 7rem !important; }
 }
 
+/* Small phones — give hero a bit more breathing room from the floating pill nav */
+@media screen and (max-width: 480px) {
+  .topnav { top: 10px; }
+  .topnav a.icon { width: 36px; height: 36px; }
+}
+
 /* --------- Smooth page entrance --------- */
 body { animation: pageFadeIn .6s ease both; }
 @keyframes pageFadeIn {
