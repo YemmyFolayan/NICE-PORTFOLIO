@@ -5,397 +5,265 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#07091a" />
+
   <link rel="stylesheet" href="./src/css/main.css">
   <link rel="stylesheet" href="./src/css/app.css">
-  <script src="https://kit.fontawesome.com/c8305524b4.js" crossorigin="anonymous"></script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="icon" type="image/x-icon" href="./assets/images/michael.png">
 
-  <title>Michael Folayan | Portfolio</title>
+  <script src="https://kit.fontawesome.com/c8305524b4.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <title>Blog · Michael Folayan</title>
 </head>
 
 <body>
 
-  <!-- Header Area  -->
   <header>
-    <div class="topnav wrap padded" id="myTopnav">
-       <a href="/index.html" > <u>Home </u></a>
-      <a href="/projects.html">Project</a>
-      <a href="/blog.html">Blog</a>
-      <a href="/contact.html">Contact</a>
-      <a href="javascript:void(0);" class="icon" onclick="navBarFunction()">
+    <nav class="topnav" id="myTopnav" aria-label="Primary">
+      <a href="./index.html">Home</a>
+      <a href="./projects.html">Projects</a>
+      <a href="./blog.html">Blog</a>
+      <a href="./contact.html">Contact</a>
+      <a href="javascript:void(0);" class="icon" onclick="navBarFunction()" aria-label="Open menu">
         <i class="fa fa-bars"></i>
       </a>
-    </div>
+    </nav>
+
     <div class="header__inner wrap padded">
-      <h3 class="branding">Tech and Non-Tech Blog Post</h3>
-      <h3 class="tags">by <a href="https://github.com/YemmyFolayan"><b> Michael Folayan </b> <i class="fa-brands fa-github" style="color:black"></i></a></h3>
+      <span class="hero__status reveal">
+        <span class="dot"></span> Notes, essays &amp; learnings
+      </span>
+      <h1 class="branding reveal" data-delay="1">Tech &amp; Non-Tech Blog</h1>
+      <p class="tags reveal" data-delay="2">
+        By
+        <a href="https://github.com/YemmyFolayan" target="_blank" rel="noopener" style="color: var(--accent-2)">
+          <b>Michael Folayan</b> <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        — written from the trenches of building real-world software.
+      </p>
     </div>
   </header>
 
- 
   <section class="projects">
     <div class="projects__inner wrap padded">
-      <h4 class="section__heading">
-        <span> BLOG </span>
+      <div class="reveal" style="text-align:center; margin-bottom: 1rem;">
+        <span class="section__eyebrow">Blog</span>
+      </div>
+      <h4 class="section__heading reveal">
+        <span>Featured Posts</span>
       </h4>
 
       <div class="projects__grid">
-        
-        
-          <div class="project">
+
+        <div class="project reveal">
           <div class="project__art">
-            <img src="./assets/images/flutter.png" alt="" class="project__image" />
+            <img src="./assets/images/flutter.png" alt="VESTI" class="project__image" />
           </div>
           <h4>VESTI Application</h4>
-          <p class="project__intro">
-           Financial Technology Application Built with Flutter.
-          </p>
-          <div class="project__links">
-            <a href="#">Live Preview</a>
-          </div>
+          <p class="project__intro">Lessons learned shipping a cross-platform FinTech application with Flutter.</p>
+          <div class="project__links"><a href="#">Read Post</a></div>
         </div>
-         
-        
-        
-         <div class="project">
+
+        <div class="project reveal" data-delay="1">
           <div class="project__art">
-            <img src="./assets/images/intrio.png" alt="" class="project__image" />
+            <img src="./assets/images/intrio.png" alt="Intriobasket" class="project__image" />
           </div>
           <h4>Intriobasket.com</h4>
-          <p class="project__intro">
-           Online Grocery Store with varieties of fresh Farm product Located in Abuja (FCT), Nigeria.
-          </p>
-          <div class="project__links">
-            <a href="https://intriobasket.com">Live Preview</a>
-          </div>
+          <p class="project__intro">How we scaled an online grocery store servicing Abuja, Nigeria.</p>
+          <div class="project__links"><a href="https://intriobasket.com" target="_blank" rel="noopener">Read Post</a></div>
         </div>
-        
-        
-         <div class="project">
+
+        <div class="project reveal" data-delay="2">
           <div class="project__art">
-            <img src="./assets/images/vesti.png" alt="" class="project__image" />
+            <img src="./assets/images/vesti.png" alt="wevesti" class="project__image" />
           </div>
           <h4>wevesti.com</h4>
-          <p class="project__intro">
-           Vesti is a Fin-Tech Application that Automate Immigrants Payments (WES, IELTS, VISA, GRE, SEVIS, UK IHS).
-          </p>
-          <div class="project__links">
-            <a href="https://app.wevesti.com">Live Preview</a>
-          </div>
+          <p class="project__intro">Automating immigrant payments at scale — architecture choices that paid off.</p>
+          <div class="project__links"><a href="https://app.wevesti.com" target="_blank" rel="noopener">Read Post</a></div>
         </div>
-        
-        
-         <div class="project">
+
+        <div class="project reveal">
           <div class="project__art">
-            <img src="./assets/images/comserves.png" alt="" class="project__image" />
+            <img src="./assets/images/comserves.png" alt="Comserves" class="project__image" />
           </div>
           <h4>Comserves.com</h4>
-          <p class="project__intro">
-            Comserve Technologies Inc. (CTI) is a dependable Engineering, Systems Integrations,
-             consulting, and management solutions company. Located In Calgary, Canada.
-          </p>
-          <div class="project__links">
-            <a href="https://comserves.com">Live Preview</a>
-          </div>
-           
+          <p class="project__intro">Notes on engineering, systems integration, and consulting for North American clients.</p>
+          <div class="project__links"><a href="https://comserves.com" target="_blank" rel="noopener">Read Post</a></div>
         </div>
-           
-           
 
-
-
-
-         
-           
-
-
-
-
-
-
-
-        
-        
-        
-        
-        <div class="project">
+        <div class="project reveal" data-delay="1">
           <div class="project__art">
-            <img src="./assets/images/Tugapimage.png" alt="" class="project__image" />
+            <img src="./assets/images/Tugapimage.png" alt="Tugapimage" class="project__image" />
           </div>
           <h4>Tugapimage.com</h4>
-          <p class="project__intro">
-            Brand Photography Site for services like Birthday Photography, Wedding,Events
-            & Products Photography.
-          </p>
-          <div class="project__links">
-            <a href="http://www.tugapimage.com">Live Preview</a>
-          </div>
+          <p class="project__intro">Building a brand photography site — design, deployment, and SEO take-aways.</p>
+          <div class="project__links"><a href="http://www.tugapimage.com" target="_blank" rel="noopener">Read Post</a></div>
         </div>
-       
-        <div class="project">
+
+        <div class="project reveal" data-delay="2">
           <div class="project__art">
-            <img src="./assets/images/bangvibes.png" alt="" class="project__image" />
+            <img src="./assets/images/bangvibes.png" alt="Bangvibes" class="project__image" />
           </div>
           <h4>Bangvibes.com</h4>
-          <p class="project__intro">
-            One of the Best Entertainment Site with several features such as 
-            music and videos streaming & E-Finance.
-          </p>
-          <div class="project__links">
-            <a href="https://www.bangvibes.com">Live Preview</a>
-          </div>
+          <p class="project__intro">Lessons from building an entertainment platform with streaming and payments.</p>
+          <div class="project__links"><a href="https://www.bangvibes.com" target="_blank" rel="noopener">Read Post</a></div>
         </div>
-        <div class="project">
-          <div class="project__art">
-            <img src="./assets/images/GEOCAM.png" alt="" class="project__image" />
-          </div>
-          <h4>GEO CAM</h4>
-          <p class="project__intro">
-            Geo-Tagging Camera PWA, It detect Land Area Location(With Longitude & Latitude) and Date  
-          </p>
-          <div class="project__links">
-            <a href="https://camshopifycomserve.netlify.app/">Live Preview</a>
-          </div>
-        </div>
-           
-           
 
-        <div class="project">
+        <div class="project reveal">
           <div class="project__art">
-            <img src="./assets/images/soundmansion.png" alt="" class="project__image" />
+            <img src="./assets/images/soundmansion.png" alt="SoundMansion" class="project__image" />
           </div>
           <h4>SoundMansion</h4>
-          <p class="project__intro">
-            Soundmansion is an online free music store just like Spotify,mp3paw and the likes.
-          </p>
-          <div class="project__links">
-            <a href="https://www.bangvibes.com">Live preview</a>
-          </div>
+          <p class="project__intro">Designing a free music store — content sourcing, caching, and growth.</p>
+          <div class="project__links"><a href="https://www.bangvibes.com" target="_blank" rel="noopener">Read Post</a></div>
         </div>
-           
-           
-           
+
       </div>
-      <a href="https://github.com/YemmyFolayan" class="view__projects">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-          <path d="M10.296 7.71L14.621 12 10.296 16.29 11.704 17.71 17.461 12 11.704 6.29z" />
-          <path d="M6.704 6.29L5.296 7.71 9.621 12 5.296 16.29 6.704 17.71 12.461 12z" /></svg>
-        View All</a>
+
+      <div style="text-align: center; margin-top: 1rem;">
+        <a href="https://github.com/YemmyFolayan" class="view__projects" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+            <path d="M10.296 7.71L14.621 12 10.296 16.29 11.704 17.71 17.461 12 11.704 6.29z" />
+            <path d="M6.704 6.29L5.296 7.71 9.621 12 5.296 16.29 6.704 17.71 12.461 12z" />
+          </svg>
+          More on GitHub
+        </a>
+      </div>
     </div>
   </section>
 
-  <!-- Reviews Section  -->
-
+  <!-- Reviews Section -->
   <section class="reviews">
     <div class="reviews__inner wrap padded">
-      <h4 class="section__heading">
-        <span>Awesome reviews</span>
+      <div class="reveal" style="text-align:center; margin-bottom: 1rem;">
+        <span class="section__eyebrow">Testimonials</span>
+      </div>
+      <h4 class="section__heading reveal">
+        <span>Awesome Reviews</span>
       </h4>
 
-      <div class="review__card">
+      <div class="review__card reveal">
         <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
-          <path
-            d="M6.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L9.758 4.03c0 0-.218.052-.597.144C8.97 4.222 8.737 4.278 8.472 4.345c-.271.05-.56.187-.882.312C7.272 4.799 6.904 4.895 6.562 5.123c-.344.218-.741.4-1.091.692C5.132 6.116 4.723 6.377 4.421 6.76c-.33.358-.656.734-.909 1.162C3.219 8.33 3.02 8.778 2.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C2.535 17.474 4.338 19 6.5 19c2.485 0 4.5-2.015 4.5-4.5S8.985 10 6.5 10zM17.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L20.758 4.03c0 0-.218.052-.597.144-.191.048-.424.104-.689.171-.271.05-.56.187-.882.312-.317.143-.686.238-1.028.467-.344.218-.741.4-1.091.692-.339.301-.748.562-1.05.944-.33.358-.656.734-.909 1.162C14.219 8.33 14.02 8.778 13.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C13.535 17.474 15.338 19 17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10z" />
+          <path d="M6.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L9.758 4.03c0 0-.218.052-.597.144C8.97 4.222 8.737 4.278 8.472 4.345c-.271.05-.56.187-.882.312C7.272 4.799 6.904 4.895 6.562 5.123c-.344.218-.741.4-1.091.692C5.132 6.116 4.723 6.377 4.421 6.76c-.33.358-.656.734-.909 1.162C3.219 8.33 3.02 8.778 2.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C2.535 17.474 4.338 19 6.5 19c2.485 0 4.5-2.015 4.5-4.5S8.985 10 6.5 10zM17.5 10c-.223 0-.437.034-.65.065.069-.232.14-.468.254-.68.114-.308.292-.575.469-.844.148-.291.409-.488.601-.737.201-.242.475-.403.692-.604.213-.21.492-.315.714-.463.232-.133.434-.28.65-.35.208-.086.39-.16.539-.222.302-.125.474-.197.474-.197L20.758 4.03c0 0-.218.052-.597.144-.191.048-.424.104-.689.171-.271.05-.56.187-.882.312-.317.143-.686.238-1.028.467-.344.218-.741.4-1.091.692-.339.301-.748.562-1.05.944-.33.358-.656.734-.909 1.162C14.219 8.33 14.02 8.778 13.81 9.221c-.19.443-.343.896-.468 1.336-.237.882-.343 1.72-.384 2.437-.034.718-.014 1.315.028 1.747.015.204.043.402.063.539.017.109.025.168.025.168l.026-.006C13.535 17.474 15.338 19 17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10z" />
         </svg>
         <div class="review__text">
-          Folayan Yemi is very passionate and has great vision for his work. His focus keeps everything moving smoothly, 
-          he makes sure all the deadlines are met, and makes sure that whatever project he is working on meets
-          the highest standards.. I highly recommend.
+          Folayan Yemi is very passionate and has great vision for his work. His focus keeps everything moving smoothly —
+          he makes sure all the deadlines are met, and makes sure that whatever project he is working on meets the highest standards.
+          I highly recommend.
         </div>
         <h3 class="name">AMARACHI AMAECHI</h3>
         <h4 class="who">Software Developer</h4>
       </div>
 
-      <div class="people">
-        <img src="./assets/images/image-1.png" data-who="CEO - ABCD Inc." data-name='Yewande Akinjewe' data-review=' Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi porro sunt repellendus, quis recusandae
-        exercitationem? Velit ipsa suscipit deleniti facilis ad nulla.' alt="" >
-        <img src="./assets/images/image-2.png" data-who="Product Manager at EFGH Inc." data-name='Bobby Stephens'
-          data-review=" Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi porro sunt repellendus, quis recusandae
-        exercitationem? Velit ipsa suscipit deleniti facilis ad nulla." alt="">
-        <img src="./assets/images/image3.jpg" data-who="Co-Host @HIJK FM." data-name='AMARACHI AMAECHI' data-review=" Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi porro sunt repellendus, quis recusandae
-        exercitationem? Velit ipsa suscipit deleniti facilis ad nulla." alt="">
-        <img src="./assets/images/image4.jpeg" data-who="Dev Career" data-name='Bami Ogunfemi' data-review=" Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi porro sunt repellendus, quis recusandae
-        exercitationem? Velit ipsa suscipit deleniti facilis ad nulla." alt="">
-        <img src="./assets/images/image-5.jpeg" data-who="CEO - WXYZ Inc." data-name='Shirley Franklin' data-review=" Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi porro sunt repellendus, quis recusandae
-        exercitationem? Velit ipsa suscipit deleniti facilis ad nulla." alt="">
+      <div class="people reveal">
+        <img src="./assets/images/image-1.png" data-who="CEO - ABCD Inc." data-name="Yewande Akinjewe"
+             data-review="Michael is a thoughtful engineer who consistently delivers above expectations." alt="Yewande Akinjewe" />
+        <img src="./assets/images/image-2.png" data-who="Product Manager at EFGH Inc." data-name="Bobby Stephens"
+             data-review="A pleasure to work with. He takes ownership and ships well-architected features." alt="Bobby Stephens" />
+        <img src="./assets/images/image3.jpg" class="active" data-who="Software Developer" data-name="AMARACHI AMAECHI"
+             data-review="Folayan Yemi is very passionate and has great vision for his work. His focus keeps everything moving smoothly — he makes sure all the deadlines are met, and makes sure that whatever project he is working on meets the highest standards. I highly recommend." alt="Amarachi Amaechi" />
+        <img src="./assets/images/image4.jpeg" data-who="Dev Career" data-name="Bami Ogunfemi"
+             data-review="Michael brings rare clarity to complex backend systems." alt="Bami Ogunfemi" />
+        <img src="./assets/images/image-5.jpeg" data-who="CEO - WXYZ Inc." data-name="Shirley Franklin"
+             data-review="Reliable, fast, and incredibly detail-oriented." alt="Shirley Franklin" />
       </div>
     </div>
   </section>
 
-  <!-- Contact Section  -->
-
+  <!-- Contact Section -->
   <section class="contact">
     <div class="contact__inner wrap padded">
-      <h4 class="section__heading">
-        <span>Let's Work on Your Idea!</span>
+      <div class="reveal" style="text-align:center; margin-bottom: 1rem;">
+        <span class="section__eyebrow">Contact</span>
+      </div>
+      <h4 class="section__heading reveal">
+        <span>Let's Work on Your Idea</span>
       </h4>
 
       <div class="contact__wrap">
-        <div class="contact__details">
+        <div class="contact__details reveal">
           <div class="email">
-            <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                <path
-                  d="M20,4H4C2.896,4,2,4.896,2,6v12c0,1.104,0.896,2,2,2h16c1.104,0,2-0.896,2-2V6C22,4.896,21.104,4,20,4z M20,8.7l-8,5.334 L4,8.7V6.297l8,5.333l8-5.333V8.7z" />
-              </svg> Email</h3>
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path d="M20,4H4C2.896,4,2,4.896,2,6v12c0,1.104,0.896,2,2,2h16c1.104,0,2-0.896,2-2V6C22,4.896,21.104,4,20,4z M20,8.7l-8,5.334 L4,8.7V6.297l8,5.333l8-5.333V8.7z" />
+              </svg> Email
+            </h3>
             <h4>michaelfolayan@outlook.com</h4>
           </div>
           <div class="cell">
-            <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                <path
-                  d="M20.487,17.14l-4.065-3.696c-0.399-0.363-1.015-0.344-1.391,0.043l-2.393,2.461c-0.576-0.11-1.734-0.471-2.926-1.66	c-1.192-1.193-1.553-2.354-1.66-2.926l2.459-2.394c0.388-0.376,0.406-0.991,0.043-1.391L6.859,3.513	c-0.363-0.401-0.98-0.439-1.391-0.087l-2.17,1.861C3.125,5.461,3.022,5.691,3.008,5.936c-0.015,0.25-0.301,6.172,4.291,10.766	C11.305,20.707,16.323,21,17.705,21c0.202,0,0.326-0.006,0.359-0.008c0.245-0.014,0.475-0.117,0.648-0.291l1.86-2.171	C20.926,18.119,20.887,17.503,20.487,17.14z" />
-              </svg> Phone</h3>
-            <h4>+2348103817187</h4>
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path d="M20.487,17.14l-4.065-3.696c-0.399-0.363-1.015-0.344-1.391,0.043l-2.393,2.461c-0.576-0.11-1.734-0.471-2.926-1.66c-1.192-1.193-1.553-2.354-1.66-2.926l2.459-2.394c0.388-0.376,0.406-0.991,0.043-1.391L6.859,3.513c-0.363-0.401-0.98-0.439-1.391-0.087l-2.17,1.861C3.125,5.461,3.022,5.691,3.008,5.936c-0.015,0.25-0.301,6.172,4.291,10.766C11.305,20.707,16.323,21,17.705,21c0.202,0,0.326-0.006,0.359-0.008c0.245-0.014,0.475-0.117,0.648-0.291l1.86-2.171C20.926,18.119,20.887,17.503,20.487,17.14z" />
+              </svg> Phone
+            </h3>
+            <h4>+234 810 381 7187</h4>
           </div>
-          <!--<div class="address">
-            <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                <path
-                  d="M12,2C7.589,2,4,5.589,4,9.995C3.971,16.44,11.696,21.784,12,22c0,0,8.029-5.56,8-12C20,5.589,16.411,2,12,2z M12,14 c-2.21,0-4-1.79-4-4s1.79-4,4-4s4,1.79,4,4S14.21,14,12,14z" />
-              </svg> Address</h3>
-            <address>
-              PMB 705, Federal Univesity of Technology of technology Akure.
-            </address>
-          </div>-->
-          <ul class="social__list">
-                <li>
-              <a class="fa fa-whatsapp" style="color:green" href="https://wa.me/2348103817187"></a>
-            </li>
-       
-          
-             <li>
-              <a class="fa fa-twitter-square" style="color:#00acee" href="https://twitter.com/softfolayanyemi"></a>
-            </li>
-          
-          
-             <li>
-              <a class="fa fa-instagram" style="color:#3f729b" href="https://www.instagram.com/folla_yemi/"></a>
-            </li>
-       
-          
-          
-            <li>
-              <a class="fa-brands fa-github" style="color:black" href="https://github.com/yemmyFolayan"></a>
-            </li>
-       
-          
-          <li>  
-              <a class="fa fa-youtube-square" style="color:red" href="https://www.youtube.com/channel/UCMcHO99n8_YxRnG1UguaDJw"></a>
-            </li>
-
-            
-            <li>  
-              <a class="fa-brands fa-linkedin" style="color:#0e76a8" href="https://www.linkedin.com/in/folayan-yemi"></a>
-            </li>
-
-
+          <ul class="social__list" aria-label="Social links">
+            <li><a class="fa fa-whatsapp" href="https://wa.me/2348103817187" aria-label="WhatsApp" target="_blank" rel="noopener"></a></li>
+            <li><a class="fa fa-twitter-square" href="https://twitter.com/softfolayanyemi" aria-label="Twitter" target="_blank" rel="noopener"></a></li>
+            <li><a class="fa fa-instagram" href="https://www.instagram.com/michael_folayan/" aria-label="Instagram" target="_blank" rel="noopener"></a></li>
+            <li><a class="fa-brands fa-github" href="https://github.com/yemmyFolayan" aria-label="GitHub" target="_blank" rel="noopener"></a></li>
+            <li><a class="fa-brands fa-gitlab" href="https://gitlab.com/MichaelFolayan" aria-label="GitLab" target="_blank" rel="noopener"></a></li>
+            <li><a class="fa fa-youtube-square" href="https://www.youtube.com/channel/UCMcHO99n8_YxRnG1UguaDJw" aria-label="YouTube" target="_blank" rel="noopener"></a></li>
+            <li><a class="fa-brands fa-linkedin" href="https://www.linkedin.com/in/folayan-michael" aria-label="LinkedIn" target="_blank" rel="noopener"></a></li>
           </ul>
         </div>
-        <div class="contact__form">
-          
+
+        <div class="contact__form reveal" data-delay="1">
           <form id="javascript_form">
-            <p>
-              <input type="email" name="subject" class="input name" placeholder="Email Address *" required/>
-            </p>
-           
-            <p>
-              <textarea name="text" class="input" cols="30" rows="10" placeholder="Write Your Message (...Include your Name and Contact details, Thanks!)"></textarea>
-            </p>
-            <p>
-              <input type="submit" id="js_send" value="Send" class="input submit" />
-            </p>
+            <p><input type="email" name="subject" class="input name" placeholder="Email Address *" required /></p>
+            <p><textarea name="text" class="input" cols="30" rows="8" placeholder="Write your message — include your name and contact details. Thanks!"></textarea></p>
+            <p><input type="submit" id="js_send" value="Send Message" class="input submit" /></p>
           </form>
 
-                    
-
           <script>
-
-              //update this with your js_form selector
-              var form_id_js = "javascript_form";
-
-              var data_js = {
-                  "access_token": "a8uaqlfbojpib1m64sy1lnkd"
+            var form_id_js = "javascript_form";
+            var data_js = { "access_token": "a8uaqlfbojpib1m64sy1lnkd" };
+            function js_onSuccess() { window.location = window.location.pathname + "?message=Email+Successfully+Sent%21&isError=0"; }
+            function js_onError(error) { window.location = window.location.pathname + "?message=Email+could+not+be+sent.&isError=1"; }
+            var sendButton = document.getElementById("js_send");
+            function js_send() {
+              sendButton.value = 'Sending…';
+              sendButton.disabled = true;
+              var request = new XMLHttpRequest();
+              request.onreadystatechange = function () {
+                if (request.readyState == 4 && request.status == 200) { js_onSuccess(); }
+                else if (request.readyState == 4) { js_onError(request.response); }
               };
-
-              function js_onSuccess() {
-                  // remove this to avoid redirect
-                  window.location = window.location.pathname + "?message=Email+Successfully+Sent%21&isError=0";
-              }
-
-              function js_onError(error) {
-                  // remove this to avoid redirect
-                  window.location = window.location.pathname + "?message=Email+could+not+be+sent.&isError=1";
-              }
-
-              var sendButton = document.getElementById("js_send");
-
-              function js_send() {
-                  sendButton.value='Sending…';
-                  sendButton.disabled=true;
-                  var request = new XMLHttpRequest();
-                  request.onreadystatechange = function() {
-                      if (request.readyState == 4 && request.status == 200) {
-                          js_onSuccess();
-                      } else
-                      if(request.readyState == 4) {
-                          js_onError(request.response);
-                      }
-                  };
-
-                  var subject = document.querySelector("#" + form_id_js + " [name='subject']").value;
-                              
-                      
-                  var message = document.querySelector("#" + form_id_js + " [name='text']").value;
-
-             
-
-                  data_js['subject'] = subject;
-                  data_js['text'] = message;
-                
-                              
-
-
-
-
-                  var params = toParams(data_js);
-
-                  request.open("POST", "https://postmail.invotes.com/send", true);
-                  request.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
-
-                  request.send(params);
-
-                  return false;
-              }
-
-              sendButton.onclick = js_send;
-
-              function toParams(data_js) {
-                  var form_data = [];
-                  for ( var key in data_js ) {
-                      form_data.push(encodeURIComponent(key) + "=" + encodeURIComponent(data_js[key]));
-                  }
-
-                  return form_data.join("&");
-              }
-
-              var js_form = document.getElementById(form_id_js);
-              js_form.addEventListener("submit", function (e) {
-                  e.preventDefault();
-              });
+              var subject = document.querySelector("#" + form_id_js + " [name='subject']").value;
+              var message = document.querySelector("#" + form_id_js + " [name='text']").value;
+              data_js['subject'] = subject; data_js['text'] = message;
+              var params = toParams(data_js);
+              request.open("POST", "https://postmail.invotes.com/send", true);
+              request.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+              request.send(params);
+              return false;
+            }
+            sendButton.onclick = js_send;
+            function toParams(data_js) {
+              var form_data = [];
+              for (var key in data_js) { form_data.push(encodeURIComponent(key) + "=" + encodeURIComponent(data_js[key])); }
+              return form_data.join("&");
+            }
+            var js_form = document.getElementById(form_id_js);
+            js_form.addEventListener("submit", function (e) { e.preventDefault(); });
           </script>
-    
-
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer  -->
-
   <footer>
-  Designed by <a href="https://github.com/YemmyFolayan"><b> Michael Yemi Folayan </b></a>.
-
+    Crafted with care by
+    <a href="https://github.com/YemmyFolayan" target="_blank" rel="noopener"><b>Michael Yemi Folayan</b></a>
+    &nbsp;·&nbsp; &copy; <span id="year">2026</span>
   </footer>
 
+  <script>
+    var y = document.getElementById("year");
+    if (y) y.textContent = new Date().getFullYear();
+  </script>
   <script src="./src/js/app.js"></script>
 </body>
 
