@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img">
+  <title>Low-bandwidth digital identity SDK architecture</title>
+  <rect width="920" height="280" fill="#f7f7f5"/>
+  <g font-family="Georgia, Times, serif" font-size="12" fill="#111">
+    <rect x="24" y="36" width="130" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="89" y="68" text-anchor="middle">Flutter / Dart</text>
+    <rect x="166" y="36" width="130" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="231" y="68" text-anchor="middle">React Native</text>
+    <rect x="308" y="36" width="110" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="363" y="68" text-anchor="middle">Expo</text>
+    <rect x="430" y="36" width="110" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="485" y="68" text-anchor="middle">iOS Swift</text>
+    <rect x="552" y="36" width="140" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="622" y="68" text-anchor="middle">Android Kotlin</text>
+    <rect x="704" y="36" width="192" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="800" y="68" text-anchor="middle">JavaScript / TS</text>
+    <rect x="24" y="120" width="872" height="64" rx="6" fill="#fff" stroke="#222"/>
+    <text x="460" y="148" text-anchor="middle" font-weight="700">Thin SDK wrappers, payload compression, retry / offline-tolerant capture</text>
+    <text x="460" y="168" text-anchor="middle">REST identity APIs: liveness, document, and AML screening without heavy client binaries</text>
+    <rect x="24" y="204" width="280" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="164" y="236" text-anchor="middle">Low-end smartphones</text>
+    <rect x="320" y="204" width="280" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="460" y="236" text-anchor="middle">Unstable mobile networks</text>
+    <rect x="616" y="204" width="280" height="52" rx="6" fill="#fff" stroke="#222"/>
+    <text x="756" y="236" text-anchor="middle">Partner developer clinics</text>
+  </g>
+</svg>

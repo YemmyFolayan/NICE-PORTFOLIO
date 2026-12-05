@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img">
+  <title>Solar photovoltaic telemetry and off-grid microgrid edge architecture</title>
+  <rect width="920" height="280" fill="#f7f7f5"/>
+  <g font-family="Georgia, Times, serif" font-size="12" fill="#111">
+    <rect x="24" y="40" width="150" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="99" y="72" text-anchor="middle" font-weight="700">PV Array</text>
+    <text x="99" y="94" text-anchor="middle">campus / community</text>
+    <rect x="204" y="40" width="150" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="279" y="72" text-anchor="middle" font-weight="700">Sensors</text>
+    <text x="279" y="94" text-anchor="middle">voltage, current, SoC</text>
+    <rect x="384" y="40" width="170" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="469" y="72" text-anchor="middle" font-weight="700">Edge Logger</text>
+    <text x="469" y="94" text-anchor="middle">time-series store</text>
+    <rect x="584" y="40" width="150" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="659" y="72" text-anchor="middle" font-weight="700">Forecast</text>
+    <text x="659" y="94" text-anchor="middle">load / health alerts</text>
+    <rect x="764" y="40" width="132" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="830" y="72" text-anchor="middle" font-weight="700">Operators</text>
+    <text x="830" y="94" text-anchor="middle">maintenance UI</text>
+    <path d="M174 80h30M354 80h30M554 80h30M734 80h30" stroke="#222" stroke-width="1.5"/>
+    <rect x="24" y="160" width="872" height="90" rx="6" fill="#fff" stroke="#222"/>
+    <text x="460" y="192" text-anchor="middle" font-weight="700">Local-first telemetry for off-grid microgrids</text>
+    <text x="460" y="216" text-anchor="middle">Silent battery degradation is surfaced as on-site diagnostics</text>
+    <text x="460" y="238" text-anchor="middle">Co-designed with CRET-FUTA researchers and campus facility staff</text>
+  </g>
+</svg>

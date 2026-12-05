@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img">
+  <title>Intelligent traffic management architecture</title>
+  <rect width="920" height="280" fill="#f7f7f5"/>
+  <g font-family="Georgia, Times, serif" font-size="12" fill="#111">
+    <rect x="20" y="36" width="160" height="72" rx="6" fill="#fff" stroke="#222"/>
+    <text x="100" y="66" text-anchor="middle" font-weight="700">SUMO / TraCI</text>
+    <text x="100" y="86" text-anchor="middle">5-junction Akure net</text>
+    <rect x="240" y="36" width="160" height="72" rx="6" fill="#fff" stroke="#222"/>
+    <text x="320" y="66" text-anchor="middle" font-weight="700">DQN Agent</text>
+    <text x="320" y="86" text-anchor="middle">state, action, reward</text>
+    <rect x="460" y="36" width="180" height="72" rx="6" fill="#fff" stroke="#222"/>
+    <text x="550" y="66" text-anchor="middle" font-weight="700">Raspberry Pi Edge</text>
+    <text x="550" y="86" text-anchor="middle">offline inference</text>
+    <rect x="700" y="36" width="200" height="72" rx="6" fill="#fff" stroke="#222"/>
+    <text x="800" y="66" text-anchor="middle" font-weight="700">Signal Control</text>
+    <text x="800" y="86" text-anchor="middle">5 intersections</text>
+    <path d="M180 72h60" stroke="#222" stroke-width="1.5"/>
+    <path d="M400 72h60" stroke="#222" stroke-width="1.5"/>
+    <path d="M640 72h60" stroke="#222" stroke-width="1.5"/>
+    <rect x="20" y="150" width="880" height="100" rx="6" fill="#fff" stroke="#222"/>
+    <text x="460" y="178" text-anchor="middle" font-weight="700">Closed-loop urban mobility control (no continuous cloud round-trip)</text>
+    <text x="460" y="204" text-anchor="middle">Queue / occupancy sensors to encoded state to phase selection</text>
+    <text x="460" y="226" text-anchor="middle">Simulated wait-time reduction 28% to 37.7%; local inference on low-power nodes</text>
+  </g>
+</svg>

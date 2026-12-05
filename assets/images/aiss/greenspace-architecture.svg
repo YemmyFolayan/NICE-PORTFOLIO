@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img">
+  <title>Greenspace AI participatory talent accelerator architecture</title>
+  <rect width="920" height="280" fill="#f7f7f5"/>
+  <g font-family="Georgia, Times, serif" font-size="12" fill="#111">
+    <rect x="24" y="40" width="200" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="124" y="74" text-anchor="middle" font-weight="700">Skill Assessment</text>
+    <text x="124" y="96" text-anchor="middle">AI-assisted rubrics</text>
+    <rect x="248" y="40" width="200" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="348" y="74" text-anchor="middle" font-weight="700">Mentor Matching</text>
+    <text x="348" y="96" text-anchor="middle">peer + civic mentors</text>
+    <rect x="472" y="40" width="200" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="572" y="74" text-anchor="middle" font-weight="700">Project Studios</text>
+    <text x="572" y="96" text-anchor="middle">community challenges</text>
+    <rect x="696" y="40" width="200" height="80" rx="6" fill="#fff" stroke="#222"/>
+    <text x="796" y="74" text-anchor="middle" font-weight="700">Programme Ops</text>
+    <text x="796" y="96" text-anchor="middle">hackathon lineage</text>
+    <path d="M224 80h24M448 80h24M672 80h24" stroke="#222" stroke-width="1.5"/>
+    <rect x="24" y="156" width="872" height="92" rx="6" fill="#fff" stroke="#222"/>
+    <text x="460" y="190" text-anchor="middle" font-weight="700">Next.js, Node.js, TypeScript - collaborative, project-based learning</text>
+    <text x="460" y="214" text-anchor="middle">Extends GDG on Campus, Andela Learning Community, and NaijaHacks mentorship</text>
+    <text x="460" y="236" text-anchor="middle">Designed for learners outside major tech hubs building local civic systems</text>
+  </g>
+</svg>

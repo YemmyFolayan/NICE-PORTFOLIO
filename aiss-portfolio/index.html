@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="Selected Works Portfolio for the Erasmus Mundus Joint Master's Programme in Artificial Intelligence for Sustainable Societies (AISS) by Michael Iluyemi Folayan." />
+  <title>Portfolio of Selected Works | Michael Iluyemi Folayan</title>
+  <link rel="icon" type="image/png" href="../assets/images/michael.png" />
+  <link rel="stylesheet" href="../src/css/aiss-portfolio.css" />
+  <style>
+    /* Side-by-side layout for Work 4 UI & Liveness screenshots */
+    .aiss-figure__grid {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      width: 100%;
+    }
+
+    .aiss-figure__grid img {
+      max-height: 280px;
+      width: auto;
+      max-width: 48%;
+      object-fit: contain;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+    }
+
+    /* Interactive zoom affordance on all portfolio figures */
+    .aiss-figure img {
+      cursor: zoom-in;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .aiss-figure img:hover {
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Lightbox Zoom Modal */
+    .aiss-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(15, 23, 42, 0.9);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      user-select: none;
+    }
+
+    .aiss-lightbox.is-open {
+      display: flex;
+    }
+
+    .aiss-lightbox__controls {
+      position: fixed;
+      top: 1rem;
+      right: 1rem;
+      z-index: 10001;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(30, 41, 59, 0.95);
+      padding: 0.45rem 0.65rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .aiss-lightbox__controls button {
+      background: #ffffff;
+      color: #0f172a;
+      border: none;
+      border-radius: 5px;
+      padding: 0.35rem 0.65rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .aiss-lightbox__controls button:hover {
+      background: #e2e8f0;
+    }
+
+    .aiss-lightbox__level {
+      color: #f8fafc;
+      font-size: 0.82rem;
+      font-variant-numeric: tabular-nums;
+      min-width: 3.2rem;
+      text-align: center;
+    }
+
+    .aiss-lightbox__stage {
+      width: 100%;
+      height: calc(100vh - 6rem);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: grab;
+    }
+
+    .aiss-lightbox__stage.is-dragging {
+      cursor: grabbing;
+    }
+
+    .aiss-lightbox__img {
+      max-width: 90vw;
+      max-height: 82vh;
+      background: #ffffff;
+      border-radius: 6px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      transform-origin: center center;
+      transition: transform 0.12s ease-out;
+      pointer-events: none;
+    }
+
+    .aiss-lightbox__caption {
+      position: fixed;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      max-width: 85vw;
+      background: rgba(15, 23, 42, 0.88);
+      color: #f1f5f9;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .aiss-figure__grid {
+        flex-direction: column;
+      }
+      .aiss-figure__grid img {
+        max-width: 100%;
+        max-height: 320px;
+      }
+    }
+
+    @media print {
+      .no-print,
+      .aiss-lightbox {
+        display: none !important;
+      }
+      .aiss-figure--ui {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .aiss-figure__grid {
+        flex-direction: row !important;
+        gap: 0.75rem;
+      }
+      .aiss-figure__grid img {
+        max-height: 230px;
+        max-width: 48%;
+      }
+    }
+
+    @media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print,
+  .aiss-lightbox {
+    display: none !important;
+  }
+
+  .aiss-figure--ui {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .aiss-figure__grid {
+    flex-direction: row !important;
+    gap: 0.75rem;
+  }
+
+  .aiss-figure__grid img {
+    max-height: 230px;
+    max-width: 48%;
+  }
+}
+  </style>
+</head>
+<body>
+  <div class="aiss-toolbar no-print">
+    <button type="button" id="export-pdf">Export as PDF</button>
+  </div>
+
+  <main class="aiss-wrap">
+    <header class="aiss-masthead">
+      <img src="../assets/images/michael.png" alt="Portrait of Michael Iluyemi Folayan" width="88" height="88" />
+      <div>
+        <h1>Michael Iluyemi Folayan</h1>
+        <p class="programme">Portfolio of Selected Works | Erasmus Mundus Joint Master's Programme in Artificial Intelligence for Sustainable Societies (AISS)</p>
+        <p class="meta">
+          Lagos, Nigeria · Email: michaelfolayan@outlook.com · <a href="https://github.com/yemmyFolayan" target="_blank" rel="noopener noreferrer"> GitHub </a> · Tel: +234 810 381 7187
+        </p>
+      </div>
+    </header>
+
+    <p class="aiss-lede">
+      This portfolio presents five individual works demonstrating applied experience in edge artificial intelligence, renewable energy telemetry, multimodal deep learning, inclusive digital identity infrastructure, and participatory civic mentorship. Each entry is self-contained and details the background problem, system architecture, measured outcomes, required skill set, and my direct personal contribution. Click any diagram or interface image to inspect it with zoom controls.
+    </p>
+
+    <nav class="aiss-toc" aria-label="Selected Works">
+      <h2>Selected Works (5 Projects)</h2>
+      <ol>
+        <li><a href="#work-1">Intelligent Traffic Management System Using Deep Reinforcement Learning &amp; Edge Computing</a></li>
+        <li><a href="#work-2">Solar Photovoltaic Telemetry &amp; Off-Grid Microgrid Edge Architecture</a></li>
+        <li><a href="#work-3">Multicorn: Multimodal Blind Super-Resolution for Single-Cell 3D Genome Reconstruction</a></li>
+        <li><a href="#work-4">Cross-Platform Low-Bandwidth Digital Identity &amp; KYC/AML Verification SDKs</a></li>
+        <li><a href="#work-5">Greenspace AI: Participatory AI-Native Talent Accelerator &amp; Civic Tech Mentorship</a></li>
+      </ol>
+    </nav>
+
+    <!-- Work 1 -->
+    <article class="aiss-work" id="work-1">
+      <div class="aiss-work__index">Work 1 of 5</div>
+      <h2>Intelligent Traffic Management System Using Deep Reinforcement Learning &amp; Edge Computing</h2>
+      <p class="aiss-role"><strong>Role:</strong> Lead Researcher &amp; Systems Architect · <strong>Context:</strong> M.Tech Thesis, Federal University of Technology, Akure (FUTA) · 2024 – 2026</p>
+
+      <section class="aiss-block">
+        <h3>Background &amp; Problem Context</h3>
+        <p>
+          Rapid urbanization in cities such as Akure, Nigeria produces chronic intersection gridlock, lost commuter hours, and elevated carbon emissions from idling vehicles. Conventional smart-traffic systems that depend on continuous cloud connectivity fail under intermittent municipal network conditions. Addressing both urban emissions and commuter equity requires adaptive signal control that runs locally at the intersection rather than relying on distant data centers.
+        </p>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Project Summary &amp; Technical Architecture</h3>
+        <p>
+          I developed an open-source, decentralized adaptive traffic-signal controller spanning five major urban intersections in Akure. Control agents are Deep Q-Networks (DQN) trained inside SUMO (Simulation of Urban Mobility) via TraCI for closed-loop traffic simulation, then deployed for on-device inference on low-power Raspberry Pi edge nodes. The state space encodes lane queue lengths, vehicle occupancy, and active phase timings; actions select green-light phase transitions; and the reward function penalizes cumulative vehicle delay and idle fuel consumption. Running inference directly on edge nodes eliminates continuous cloud round-trips.
+        </p>
+        <p class="aiss-metrics" aria-label="Key outcomes">
+          <span>Vehicle wait time reduced by 28% to 37.7%</span>
+          <span>5-junction urban SUMO network</span>
+          <span>Low-power Raspberry Pi edge inference</span>
+          <span>Reduced idle-fuel emissions</span>
+        </p>
+        <figure class="aiss-figure">
+          <img src="../assets/images/aiss/traffic-architecture.svg" alt="Architecture diagram showing SUMO simulation training, DQN agent optimization, Raspberry Pi edge inference, and five-intersection signal control." />
+          <figcaption>Figure 1. Simulation-to-edge deployment architecture for the five-junction Akure traffic controller.</figcaption>
+        </figure>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Required Skill Set &amp; My Exact Contribution</h3>
+        <ul class="aiss-skills">
+          <li>Python</li>
+          <li>PyTorch</li>
+          <li>Deep Reinforcement Learning (DQN)</li>
+          <li>SUMO / TraCI</li>
+          <li>Edge Computing (Raspberry Pi)</li>
+          <li>Urban Mobility Modeling</li>
+        </ul>
+        <p>
+          I formulated the Markov Decision Process (state, action, and reward structure), modeled the five-junction road network in SUMO, trained and evaluated the DQN agents against fixed-time baselines, and benchmarked edge inference latency on Raspberry Pi hardware.
+        </p>
+      </section>
+    </article>
+
+    <!-- Work 2 -->
+    <article class="aiss-work" id="work-2">
+      <div class="aiss-work__index">Work 2 of 5</div>
+      <h2>Solar Photovoltaic Telemetry &amp; Off-Grid Microgrid Edge Architecture</h2>
+      <p class="aiss-role"><strong>Role:</strong> Volunteer Technical Lead · <strong>Context:</strong> Centre for Renewable Energy Technology (CRET), FUTA · 2023 – 2026</p>
+
+      <section class="aiss-block">
+        <h3>Background &amp; Problem Context</h3>
+        <p>
+          Off-grid solar microgrids serving institutional and community facilities frequently suffer silent battery degradation and unscheduled outages because local operators lack granular, real-time diagnostics. Without accessible telemetry, renewable generation capacity is wasted and campus or community services experience preventable power interruptions.
+        </p>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Project Summary &amp; Technical Architecture</h3>
+        <p>
+          I designed and deployed a low-power solar photovoltaic (PV) telemetry and data-logging pipeline paired with an edge-computing load-forecasting prototype. Hardware sensors capture panel voltage, current, and battery state-of-charge; an on-site logger stores time-series records locally without requiring constant internet access; and a lightweight forecasting module flags abnormal load stress and battery health drift. Alert thresholds and diagnostic views were co-designed directly with energy researchers and campus maintenance technicians so outputs fit existing operational workflows.
+        </p>
+        <p class="aiss-metrics" aria-label="Key outcomes">
+          <span>Offline-resilient local PV telemetry logging</span>
+          <span>Edge load-forecasting prototype</span>
+          <span>Co-designed with CRET facility operators</span>
+        </p>
+        <figure class="aiss-figure">
+          <img src="../assets/images/aiss/solar-telemetry.svg" alt="Architecture diagram illustrating solar PV array sensors, local edge data logger, forecasting module, and facility operator feedback." />
+          <figcaption>Figure 2. Sensor-to-operator telemetry and edge forecasting pipeline for off-grid solar installations.</figcaption>
+        </figure>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Required Skill Set &amp; My Exact Contribution</h3>
+        <ul class="aiss-skills">
+          <li>IoT Telemetry Architecture</li>
+          <li>Edge AI Prototyping</li>
+          <li>Python</li>
+          <li>Time-Series Data Logging</li>
+          <li>Stakeholder Co-Design</li>
+        </ul>
+        <p>
+          I architected the sensor-to-storage data pipeline, implemented the local load-forecasting prototype, and facilitated requirement-gathering sessions with facility operators to align system diagnostics with practical maintenance routines.
+        </p>
+      </section>
+    </article>
+
+    <!-- Work 3 -->
+    <article class="aiss-work" id="work-3">
+      <div class="aiss-work__index">Work 3 of 5</div>
+      <h2>Multicorn: Multimodal Blind Super-Resolution for Single-Cell 3D Genome Reconstruction</h2>
+      <p class="aiss-role"><strong>Role:</strong> Human-Inspired Research Fellow / Co-Author · <strong>Context:</strong> Oluwadare Lab, University of North Texas · 2025 – Present</p>
+
+      <section class="aiss-block">
+        <h3>Background &amp; Problem Context</h3>
+        <p>
+          High-resolution single-cell Hi-C contact maps are critical for studying 3D chromatin organization and gene regulation, yet deep sequencing at single-cell resolution is financially and computationally prohibitive. Recovering high-resolution contact maps from sparse, lower-cost measurements enables broader access to 3D genomics research while reducing experimental resource consumption.
+        </p>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Project Summary &amp; Technical Architecture</h3>
+        <p>
+          Multicorn is a sample-efficient multimodal deep-learning framework that integrates sparse single-cell Hi-C contact matrices with complementary functional genomics tracks (ATAC-seq, ChIP-seq, and RNA-seq). A multimodal fusion architecture performs blind super-resolution, reconstructing fine-scale 3D chromatin interaction patterns without assuming a fixed degradation kernel while maintaining lower compute overhead than high-depth sequencing pipelines. Controlled ablation experiments quantify the structural contribution of each epigenetic and transcriptomic modality.
+        </p>
+        <p class="aiss-metrics" aria-label="Key outcomes">
+          <span>Multimodal fusion (scHi-C + ATAC, ChIP, RNA-seq)</span>
+          <span>Blind super-resolution of sparse contact maps</span>
+          <span>Sample-efficient training with lower compute overhead</span>
+          <span>Peer-reviewed workshop presentation &amp; manuscript</span>
+        </p>
+        <figure class="aiss-figure">
+          <img src="../assets/images/aiss/multicorn-architecture.svg" alt="Architecture diagram showing sparse single-cell Hi-C and auxiliary genomic tracks fused into a blind super-resolution network." />
+          <figcaption>Figure 3. Multimodal fusion and blind super-resolution pipeline in Multicorn.</figcaption>
+        </figure>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Required Skill Set &amp; My Exact Contribution</h3>
+        <ul class="aiss-skills">
+          <li>PyTorch</li>
+          <li>Multimodal Deep Learning</li>
+          <li>Blind Super-Resolution</li>
+          <li>Hi-C Matrix Processing</li>
+          <li>ATAC-seq / ChIP-seq / RNA-seq</li>
+        </ul>
+        <p>
+          I engineered the multimodal fusion training pipelines, executed modality-ablation experiments to validate structural chromatin recovery, and co-authored the workshop presentation and research manuscript.
+        </p>
+      </section>
+    </article>
+
+    <!-- Work 4 -->
+    <article class="aiss-work" id="work-4">
+      <div class="aiss-work__index">Work 4 of 5</div>
+      <h2>Cross-Platform Low-Bandwidth Digital Identity &amp; KYC/AML Verification SDKs</h2>
+      <p class="aiss-role"><strong>Role:</strong> Technical Support Lead &amp; SDK Engineer · <strong>Context:</strong> Dojah Inc · 2021 – Present</p>
+
+      <section class="aiss-block">
+        <h3>Background &amp; Problem Context</h3>
+        <p>
+          Millions of residents across emerging markets face exclusion from essential financial and civic services because biometric and identity-verification workflows assume flagship smartphones and high-speed broadband. Heavy capture payloads and complex integration requirements cause high drop-off rates on low-end devices and unstable mobile networks. Inclusive digital infrastructure must remain lightweight on client hardware and straightforward for local developers to deploy.
+        </p>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Project Summary &amp; Technical Architecture</h3>
+        <p>
+          I built, maintained, and documented lightweight cross-platform identity-verification SDKs across Flutter, React Native, Expo, iOS (Swift), Android (Kotlin), and JavaScript. Each client wrapper interfaces with REST identity APIs for document verification, biometric liveness detection, and AML screening, incorporating payload compression, resilient retry handling, and client-side diagnostics tailored to constrained networks. Alongside engineering, I led a three-person technical support team and conducted iterative usability clinics with partner developers to streamline onboarding.
+        </p>
+        <p class="aiss-metrics" aria-label="Key outcomes">
+          <span>6 cross-platform mobile and web SDK wrappers</span>
+          <span>Led 3-engineer technical support team</span>
+          <span>Iterative usability clinics with partner teams</span>
+          <span>Reduced client integration turnaround time</span>
+        </p>
+        <figure class="aiss-figure">
+          <img src="../assets/images/aiss/identity-sdk-architecture.svg" alt="Architecture diagram showing six mobile and web SDK wrappers connecting to REST identity verification services." />
+          <figcaption>Figure 4a. Cross-platform SDK architecture optimized for low-bandwidth verification.</figcaption>
+        </figure>
+        <figure class="aiss-figure aiss-figure--ui">
+          <div class="aiss-figure__grid">
+            <img src="../assets/images/Dojah.png" alt="Identity verification widget interface showing low-bandwidth KYC onboarding flow." />
+            <img src="../assets/images/Dojah2.png" alt="Biometric liveness check portrait capture screen on mobile device." />
+          </div>
+          <figcaption>Figure 4b. Low-bandwidth KYC verification widget (left) and mobile biometric liveness capture interface (right) from the cross-platform SDK stack.</figcaption>
+        </figure>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Required Skill Set &amp; My Exact Contribution</h3>
+        <ul class="aiss-skills">
+          <li>Flutter / Dart</li>
+          <li>React Native &amp; Expo</li>
+          <li>Swift &amp; Kotlin</li>
+          <li>TypeScript / JavaScript</li>
+          <li>REST APIs</li>
+          <li>Usability Testing &amp; Developer Experience</li>
+        </ul>
+        <p>
+          I maintained the cross-platform SDK wrappers, built diagnostic and error-reporting utilities, authored integration documentation, and led partner usability clinics to ensure reliable completion on low-end devices.
+        </p>
+      </section>
+    </article>
+
+    <!-- Work 5 -->
+    <article class="aiss-work" id="work-5">
+      <div class="aiss-work__index">Work 5 of 5</div>
+      <h2>Greenspace AI: Participatory AI-Native Talent Accelerator &amp; Civic Tech Mentorship</h2>
+      <p class="aiss-role"><strong>Role:</strong> Co-Builder &amp; Technical Architect · <strong>Context:</strong> Nigeria · 2025 – Present</p>
+
+      <section class="aiss-block">
+        <h3>Background &amp; Problem Context</h3>
+        <p>
+          Early-career technologists outside major commercial hubs often lack structured, equitable pathways to build practical AI and software systems tailored to local community needs. While grassroots hackathons spark initial interest, communities need sustained mentorship and project-based learning environments that keep human agency and local problem-solving at the center.
+        </p>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Project Summary &amp; Technical Architecture</h3>
+        <p>
+          Greenspace AI is an AI-assisted skill-assessment and peer-mentorship platform structured around collaborative, community-anchored projects. Built with Next.js, Node.js, and TypeScript, the system combines rubric-driven competency evaluation, mentor-matching workflows, and collaborative project studios focused on local civic challenges. It formalizes lessons from my multi-year mentorship across Google Developer Groups (GDG) on Campus, Andela Learning Community (ALC), and NaijaHacks into a continuous learning infrastructure.
+        </p>
+        <p class="aiss-metrics" aria-label="Key outcomes">
+          <span>Rubric-driven skill assessment workflows</span>
+          <span>Peer and mentor-matching engine</span>
+          <span>Community-focused civic project studios</span>
+          <span>Built on GDG, ALC &amp; NaijaHacks mentorship</span>
+        </p>
+        <figure class="aiss-figure">
+          <img src="../assets/images/aiss/greenspace-architecture.svg" alt="Architecture diagram illustrating skill assessment modules, mentor matching, and civic project studios." />
+          <figcaption>Figure 5. Modular architecture for participatory, project-based technical mentorship.</figcaption>
+        </figure>
+      </section>
+
+      <section class="aiss-block">
+        <h3>Required Skill Set &amp; My Exact Contribution</h3>
+        <ul class="aiss-skills">
+          <li>Next.js</li>
+          <li>Node.js</li>
+          <li>TypeScript</li>
+          <li>AI Assessment Workflows</li>
+          <li>Community Program Design</li>
+        </ul>
+        <p>
+          I designed the full-stack platform architecture, structured the rubric-based assessment workflows and mentor-matching logic, and continue to co-lead curriculum alignment with community mentors.
+        </p>
+      </section>
+    </article>
+
+    <footer class="aiss-close">
+      <p>Michael Iluyemi Folayan · Portfolio of Selected Works · EMJM Artificial Intelligence for Sustainable Societies (AISS)</p>
+    </footer>
+  </main>
+
+  <!-- Interactive Lightbox with Zoom & Pan Controls -->
+  <div class="aiss-lightbox no-print" id="aiss-lightbox" role="dialog" aria-modal="true" aria-label="Image zoom viewer">
+    <div class="aiss-lightbox__controls">
+      <button type="button" id="zoom-out" title="Zoom out (-)">−</button>
+      <span class="aiss-lightbox__level" id="zoom-level">100%</span>
+      <button type="button" id="zoom-in" title="Zoom in (+)">+</button>
+      <button type="button" id="zoom-reset" title="Reset zoom (0)">Reset</button>
+      <button type="button" id="zoom-close" title="Close (Esc)">Close ✕</button>
+    </div>
+    <div class="aiss-lightbox__stage" id="lightbox-stage">
+      <img class="aiss-lightbox__img" id="lightbox-img" src="" alt="" />
+    </div>
+    <div class="aiss-lightbox__caption" id="lightbox-caption"></div>
+  </div>
+
+  <script>
+    (function () {
+      var exportBtn = document.getElementById("export-pdf");
+      if (exportBtn) {
+        exportBtn.addEventListener("click", function () {
+          window.print();
+        });
+      }
+
+      var lightbox = document.getElementById("aiss-lightbox");
+      var stage = document.getElementById("lightbox-stage");
+      var lbImg = document.getElementById("lightbox-img");
+      var lbCaption = document.getElementById("lightbox-caption");
+      var levelDisplay = document.getElementById("zoom-level");
+      var btnIn = document.getElementById("zoom-in");
+      var btnOut = document.getElementById("zoom-out");
+      var btnReset = document.getElementById("zoom-reset");
+      var btnClose = document.getElementById("zoom-close");
+
+      var scale = 1;
+      var posX = 0;
+      var posY = 0;
+      var isDragging = false;
+      var startX = 0;
+      var startY = 0;
+
+      function updateTransform() {
+        lbImg.style.transform = "translate(" + posX + "px, " + posY + "px) scale(" + scale + ")";
+        levelDisplay.textContent = Math.round(scale * 100) + "%";
+      }
+
+      function resetView() {
+        scale = 1;
+        posX = 0;
+        posY = 0;
+        updateTransform();
+      }
+
+      function setZoom(nextScale) {
+        scale = Math.min(Math.max(nextScale, 0.5), 4);
+        if (scale === 1) {
+          posX = 0;
+          posY = 0;
+        }
+        updateTransform();
+      }
+
+      function openLightbox(imgEl) {
+        var figure = imgEl.closest("figure");
+        var captionEl = figure ? figure.querySelector("figcaption") : null;
+        lbImg.src = imgEl.currentSrc || imgEl.src;
+        lbImg.alt = imgEl.alt || "";
+        lbCaption.textContent = captionEl ? captionEl.textContent : imgEl.alt || "";
+        resetView();
+        lightbox.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        document.body.style.overflow = "";
+        lbImg.src = "";
+      }
+
+      var figureImages = document.querySelectorAll(".aiss-figure img");
+      figureImages.forEach(function (img) {
+        img.setAttribute("tabindex", "0");
+        img.setAttribute("title", "Click to zoom");
+        img.addEventListener("click", function () {
+          openLightbox(img);
+        });
+        img.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLightbox(img);
+          }
+        });
+      });
+
+      btnIn.addEventListener("click", function () { setZoom(scale + 0.35); });
+      btnOut.addEventListener("click", function () { setZoom(scale - 0.35); });
+      btnReset.addEventListener("click", resetView);
+      btnClose.addEventListener("click", closeLightbox);
+
+      stage.addEventListener("wheel", function (e) {
+        if (!lightbox.classList.contains("is-open")) return;
+        e.preventDefault();
+        var delta = e.deltaY < 0 ? 0.25 : -0.25;
+        setZoom(scale + delta);
+      }, { passive: false });
+
+      stage.addEventListener("mousedown", function (e) {
+        if (scale <= 1) return;
+        isDragging = true;
+        startX = e.clientX - posX;
+        startY = e.clientY - posY;
+        stage.classList.add("is-dragging");
+      });
+
+      window.addEventListener("mousemove", function (e) {
+        if (!isDragging) return;
+        posX = e.clientX - startX;
+        posY = e.clientY - startY;
+        updateTransform();
+      });
+
+      window.addEventListener("mouseup", function () {
+        if (isDragging) {
+          isDragging = false;
+          stage.classList.remove("is-dragging");
+        }
+      });
+
+      stage.addEventListener("click", function (e) {
+        if (e.target === stage && scale === 1) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (!lightbox.classList.contains("is-open")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "+" || e.key === "=") setZoom(scale + 0.35);
+        if (e.key === "-") setZoom(scale - 0.35);
+        if (e.key === "0") resetView();
+      });
+    })();
+  </script>
+</body>
+</html>

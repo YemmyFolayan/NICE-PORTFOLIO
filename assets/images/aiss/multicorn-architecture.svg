@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img">
+  <title>Multicorn multimodal chromatin reconstruction</title>
+  <rect width="920" height="280" fill="#f7f7f5"/>
+  <g font-family="Georgia, Times, serif" font-size="12" fill="#111">
+    <rect x="24" y="32" width="150" height="56" rx="6" fill="#fff" stroke="#222"/>
+    <text x="99" y="66" text-anchor="middle" font-weight="700">Sparse scHi-C</text>
+    <rect x="24" y="100" width="150" height="40" rx="6" fill="#fff" stroke="#222"/>
+    <text x="99" y="126" text-anchor="middle">ATAC-seq</text>
+    <rect x="24" y="152" width="150" height="40" rx="6" fill="#fff" stroke="#222"/>
+    <text x="99" y="178" text-anchor="middle">ChIP-seq</text>
+    <rect x="24" y="204" width="150" height="40" rx="6" fill="#fff" stroke="#222"/>
+    <text x="99" y="230" text-anchor="middle">RNA-seq</text>
+    <rect x="250" y="88" width="220" height="104" rx="6" fill="#fff" stroke="#222"/>
+    <text x="360" y="128" text-anchor="middle" font-weight="700">Multimodal Fusion</text>
+    <text x="360" y="150" text-anchor="middle">blind super-resolution</text>
+    <text x="360" y="172" text-anchor="middle">sample-efficient training</text>
+    <rect x="540" y="88" width="180" height="104" rx="6" fill="#fff" stroke="#222"/>
+    <text x="630" y="136" text-anchor="middle" font-weight="700">High-res 3D</text>
+    <text x="630" y="158" text-anchor="middle">chromatin structure</text>
+    <rect x="750" y="88" width="146" height="104" rx="6" fill="#fff" stroke="#222"/>
+    <text x="823" y="136" text-anchor="middle" font-weight="700">Ablations</text>
+    <text x="823" y="158" text-anchor="middle">modality drop tests</text>
+    <path d="M174 60h76v80M174 120h76M174 172h76v-32M174 224h76v-84" stroke="#222" fill="none" stroke-width="1.2"/>
+    <path d="M470 140h70M720 140h30" stroke="#222" stroke-width="1.5"/>
+  </g>
+</svg>
